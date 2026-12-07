@@ -10,28 +10,12 @@
 ```javascript
 const Anson = {
   Language: [
-    Python,
-    TypeScript,
-    JavaScript,
-    Java,
-    C, // ...
+    Python, TypeScript, JavaScript, Java, C // ...
   ],
   Frameworks: [
-    Vue,
-    React,
-    Node,
-    Express,
-    MySQL,
-    PostgreSQL,
-    TailwindCSS,
-    MongoDB,
-    Prisma,
-    Bun,
-    Hono,
-    Bootstrap,
-    Docker,
-    Linux,
-    Git, // ...
+    Vue, React, Node, Express, MySQL,
+    PostgreSQL, TailwindCSS, MongoDB, Prisma,
+    Bun, Hono, Bootstrap, Docker, Linux, Git // ...
   ],
 };
 ```
