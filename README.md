@@ -2,21 +2,37 @@
 
 <TABLE>
    <TR>
-      <TD><img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ansonhex&show_icons=true&count_private=true&theme=jolly&icon_color=5CBDD8&bg_color=15,123175,5B2749,777777&hide_border=true&text_color=ffffffcc&title_color=b596e5"></TD>
-      <TD><img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ansonhex&layout=compact&theme=jolly&icon_color=5CBDD8&bg_color=15,123175,5B2749,777777&hide_border=true&text_color=ffffffcc&title_color=b596e5"></TD>
+      <TD><img src="https://github-stats-extended.vercel.app/api?username=ansonhex&show_icons=true&count_private=true&theme=jolly&icon_color=5CBDD8&bg_color=15,123175,5B2749,777777&hide_border=true&text_color=ffffffcc&title_color=b596e5"></TD>
+      <TD><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ansonhex&layout=compact&theme=jolly&icon_color=5CBDD8&bg_color=15,123175,5B2749,777777&hide_border=true&text_color=ffffffcc&title_color=b596e5"></TD>
    </TR>
 </TABLE>
 
 ```javascript
 const Anson = {
   Language: [
-    Python, TypeScript, JavaScript, Java, C // ...
+    Python,
+    TypeScript,
+    JavaScript,
+    Java,
+    C, // ...
   ],
   Frameworks: [
-    React, React Native, Node, Express, MySQL,
-    PostgreSQL, TailwindCSS, MongoDB, Prisma,
-    Bun, Hono, Bootstrap, Docker, Linux, Git // ...
-  ]
+    Vue,
+    React,
+    Node,
+    Express,
+    MySQL,
+    PostgreSQL,
+    TailwindCSS,
+    MongoDB,
+    Prisma,
+    Bun,
+    Hono,
+    Bootstrap,
+    Docker,
+    Linux,
+    Git, // ...
+  ],
 };
 ```
 
